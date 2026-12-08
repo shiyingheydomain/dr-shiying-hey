@@ -42,3 +42,7 @@ She specialises in the voice and throat, as well as swallowing and breathing, in
 * **Website:** [https://www.drhey.co.uk](https://www.drhey.co.uk) | `secretary@drhey.co.uk`
 * **LinkedIn:** [Shiying Hey on LinkedIn](https://www.linkedin.com/in/shiying-hey-a62908236/)
 * **Welbeck Profile:** [Miss Shiying Hey — Welbeck](https://welbeck.com/find-a-specialist/miss-shiying-hey)
+
+## Areas of Expertise
+
+Voice specialist · Throat specialist · Private ENT · Hoarse voice · Lost voice · Vocal cord problems · Voice doctor for singers · Difficulty swallowing · Lump in throat · Cough that won't go away
